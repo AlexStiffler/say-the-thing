@@ -5,9 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#171717" />
     <meta name="description" content="That innocent little “Hey!” can leave a whole chat hanging. Send the question with your hello, skip the awkward pause, and let people reply when they’re free." />
-    <title>The Tiny “Hey!” That Stalls Your Chat — Skip Hello</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<title>The Tiny “Hey!” That Stalls Your Chat — Skip Hello</title>
     <script src="https://cdn.tailwindcss.com"></script>
-  </head>
+  <style>
+footer a.pizza-link,footer a.pizza-link:hover{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:42px;padding:0 15px;border-radius:9px;background:#b7b8e5;color:#202020;font-family:inherit;font-size:13px;font-weight:600;line-height:1.2;white-space:nowrap;text-decoration:none;transition:filter .15s}
+footer a.pizza-link:hover{filter:brightness(1.1);text-decoration:underline;text-underline-offset:3px}
+footer a.pizza-link:focus-visible{outline:2px solid #b7b8e5;outline-offset:3px}
+footer:last-of-type .pizza-link{align-self:flex-start}@media(min-width:640px){main>footer{flex-wrap:wrap}main>footer .pizza-link{align-self:center}}
+</style>
+</head>
   <body class="min-h-screen bg-[#171717] font-sans text-[#f5f5f5] antialiased selection:bg-[#6264a7] selection:text-white">
     <main class="mx-auto flex min-h-screen w-full max-w-[1440px] flex-col px-5 py-5 sm:px-8 lg:px-12">
       <nav class="flex items-center justify-between border-b border-white/10 pb-5" aria-label="Main navigation">
@@ -70,7 +77,7 @@
         <p id="revolution-response" class="min-h-6 text-sm font-medium text-[#c1c2ed]" aria-live="polite"></p>
       </section>
 
-      <footer class="flex flex-col gap-3 border-t border-white/10 py-6 text-xs text-[#a6a6a6] sm:flex-row sm:items-center sm:justify-between"><span class="inline-flex items-center gap-2"><svg viewBox="0 0 24 24" fill="none" class="h-4 w-4 text-[#b7b8e5]" aria-hidden="true"><path d="M12 3.75v3M12 17.25v3M3.75 12h3M17.25 12h3M6.16 6.16l2.12 2.12m7.44 7.44 2.12 2.12m0-11.68-2.12 2.12m-7.44 7.44-2.12 2.12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="12" r="3.25" stroke="currentColor" stroke-width="1.5"/></svg>Good chat is thoughtful chat.</span><a class="transition hover:text-white" href="https://akhilsharma.co/" target="_blank" rel="noreferrer">akhilsharma.co <span aria-hidden="true">↗</span></a></footer>
+      <footer class="flex flex-col gap-3 border-t border-white/10 py-6 text-xs text-[#a6a6a6] sm:flex-row sm:items-center sm:justify-between"><span class="inline-flex items-center gap-2"><svg viewBox="0 0 24 24" fill="none" class="h-4 w-4 text-[#b7b8e5]" aria-hidden="true"><path d="M12 3.75v3M12 17.25v3M3.75 12h3M17.25 12h3M6.16 6.16l2.12 2.12m7.44 7.44 2.12 2.12m0-11.68-2.12 2.12m-7.44 7.44-2.12 2.12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="12" cy="12" r="3.25" stroke="currentColor" stroke-width="1.5"/></svg>Good chat is thoughtful chat.</span><a class="transition hover:text-white" href="https://akhilsharma.co/" target="_blank" rel="noreferrer">akhilsharma.co <span aria-hidden="true">↗</span></a><a class="pizza-link" href="https://buymeacoffee.com/alexawesome" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M3 6Q12 0 21 6L12 22Z M5 9Q12 4 19 9"/><circle cx="10" cy="11" r="1"/><circle cx="14" cy="13" r="1"/></svg>Buy me a pizza <span aria-hidden="true">↗</span></a></footer>
     </main>
     <script>
       const noButton = document.getElementById('no-button');
